@@ -1,6 +1,11 @@
 DeepSkyCopilot - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+2026-12-09
+- **Planet videos.** Pick a planet on the map (those your telescope sees big enough) and the app records a video ready to stack in DeepSkyForce, focusing and centring on the planet itself.
+- **Share your night, view only.** A separate link or QR lets anyone you choose watch, from wherever they are, what your telescope is doing at home —session, photos and plan— without being able to touch anything.
+- **More control from your phone.** Pause the plan, park in an emergency, change times and durations, add objects by name and connect the telescope without getting up.
+
 2026-11-28
 - **Moon videos.** Pick the Moon on the map and the app records a video ready to stack in DeepSkyForce, with the exposure and centring adjusted by themselves.
 - **Mosaics by stretching the framing.** Drag the framing's handles on the map to cover the area you want and the app works out the photos needed and, if they don't fit in one night, how many nights you need.

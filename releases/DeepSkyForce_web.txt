@@ -1,6 +1,9 @@
 DeepSkyForce - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+09/12/2026
+- **Los planetas, con sus bandas y su detalle.** Suelta un vídeo de Júpiter, Saturno o Marte y obtienes una imagen nítida del planeta, con el detalle que la turbulencia de la atmósfera suele esconder.
+
 28/11/2026
 - **La Luna, con todo su relieve y su color.** Suelta un vídeo de la Luna y obtienes una foto de la Luna nítida, con los cráteres marcados y un color mineral opcional.
 - **El Sol, con su superficie al descubierto.** Suelta un vídeo del Sol y obtienes un disco limpio y natural, sin grano, con las manchas solares bien marcadas aunque haya nubes ligeras.

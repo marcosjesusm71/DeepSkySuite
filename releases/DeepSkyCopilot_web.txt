@@ -1,6 +1,11 @@
 DeepSkyCopilot - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+2026-12-09
+- **Vídeos de planetas.** Pulsa un planeta en el mapa (los que tu telescopio ve con tamaño suficiente) y la app graba un vídeo listo para apilar en DeepSkyForce, enfocando y centrando sobre el propio planeta.
+- **Comparte tu noche, solo para ver.** Un enlace o QR aparte deja que quien quieras vea desde donde esté lo que hace tu telescopio en casa —sesión, fotos y plan— sin poder tocar nada.
+- **Más control desde el móvil.** Pausa el plan, aparca de emergencia, cambia horas y tiempos, añade objetos por su nombre y conecta el telescopio sin levantarte.
+
 2026-11-28
 - **Vídeos de la Luna.** Elige la Luna en el mapa y la app graba un vídeo listo para apilar en DeepSkyForce, con la exposición y el centrado ajustados por sí solos.
 - **Mosaicos estirando el encuadre.** Arrastra las asas del encuadre en el mapa para cubrir la zona que te interesa y la app calcula las fotos que hacen falta y, si no caben en una noche, cuántas noches necesitas.

@@ -1,6 +1,9 @@
 DeepSkyForce - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+09/12/2026
+- **The planets, with their bands and detail.** Drop in a video of Jupiter, Saturn or Mars and get a sharp image of the planet, with the detail that atmospheric turbulence usually hides.
+
 28/11/2026
 - **The Moon, with all its relief and colour.** Drop in a video of the Moon and get a sharp photo of the Moon, with crisp craters and an optional mineral colour.
 - **The Sun, with its surface revealed.** Drop in a video of the Sun and get a clean, natural, grain-free disc with the sunspots clearly marked, even with light clouds.

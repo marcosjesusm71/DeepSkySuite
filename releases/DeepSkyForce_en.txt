@@ -1,6 +1,11 @@
 DeepSkyForce - What's new
 =========================
 
+09/12/2026
+- Planets from a video (SER, RAW AVI or MP4): the planet is recognised from the file name or the content (and can be changed in the Object selector), all the frames are stacked by default and the image comes out cropped to the planet. Alignment is multi-point, so it compensates the distortion that turbulence causes from one frame to the next, and it corrects atmospheric dispersion (the red edge on top and blue one below). Its finish adjusts sharpness, deconvolution, noise reduction, dispersion, saturation and brightness live.
+- The finish settings for the Moon, the Sun and the planets are now calculated from what each video measures (disc colour, limb darkening, noise, blur) instead of always being the same, and “Restore” goes back to those values. If a planet comes out burnt from too much exposure, it warns you.
+- Fixed: on Windows, Microsoft Defender could flag the automatic update as a trojan (false positive). The app now replaces itself without any hidden script; it applies to updates from this version onwards.
+
 28/11/2026
 - Moon from a video: drop the RAW .avi (best) or an MP4 and the sharpest frames are picked, aligned and stacked at double resolution, with a finish made for the Moon (sharpness, local contrast, saturation, brightness and «Mineral Moon», which separates the colour of the maria and the highlands) that you adjust live. The image comes out with the video's framing and can be cropped or rotated like any other (the crop is kept when you change the settings).
 - Sun from a video with a solar filter: the object is recognised from the file name or, if that says nothing, from the video content (and can be changed in the Object selector). It has its own finish, with natural colour by default: «Reduce noise» (avoids the orange-peel look), «Sunspots» (darkens and defines spots and pores only where they stand out from the noise), «Flatten disc» (removes the darkening at the edge and the veil of the clouds), sharpness, brightness and an optional «Solar colour». With clouds, every frame is brought to the same level before they are added.
