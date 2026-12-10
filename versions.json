@@ -16,6 +16,21 @@
             "version": "2026.12.09"
           }
         }
+      },
+      "Windows": {
+        "zip": "DeepSkySuite-Windows-2026-12-09.zip",
+        "size": 281716776,
+        "sha256": "7dfdfa40f6927223db379658a69527ac71568b6337bcaf83a94827dcc217a0f0",
+        "apps": {
+          "DeepSkyForce": {
+            "built_at": "2026-12-09T19:46:51+00:00",
+            "version": "2026.12.09"
+          },
+          "DeepSkyCopilot": {
+            "built_at": "2026-12-09T19:51:22+00:00",
+            "version": "2026.12.09"
+          }
+        }
       }
     },
     {
@@ -718,5 +733,5 @@
       }
     }
   ],
-  "signature": "fd736ee191a7f6d6490df64ce24ca877c152f9fd2193ad56e66c886036f7a4219e0426ba48b8fec489b0489dc4376f0ebfdc31d866fb72a7de1f15b65b989e0d"
+  "signature": "cc4bfe4b5382fd1a97246011e84970d84bb9e4e1ccfb63487f778f172e150930e172bce8919800e77c4f661eba7b1389bfd2ccca1f739e94da43e58fb0013704"
 }
