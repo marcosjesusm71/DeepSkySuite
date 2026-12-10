@@ -15,16 +15,15 @@ and Windows. **DeepSkyCopilot** runs your night of capture (polar alignment, ASC
 **DeepSkyForce** stacks and processes your FITS files in one click. Website: https://www.deepskysuite.com/en/ ·
 Download: [latest release](../../releases/latest).
 
-> **Beta abierta.** Cualquiera puede descargarla y usarla gratis. Lo que más ayuda es que la
-> pruebes en tus noches reales y nos cuentes qué falla y qué echas en falta.
+> **El uso de las aplicaciones es gratuito.** Cualquiera puede descargarlas y usarlas, sin caducidad.
 
-## Cómo opinar
+## Ayuda y contacto
 
 - **Botón «Mensajes»** en la cabecera de las dos apps: cuenta el error o la idea, añade
   capturas si quieres y la app adjunta el registro del día. Cuando se resuelve, la app te
   avisa con la respuesta.
-- **Telegram:** https://t.me/deepskysuite
 - **Correo:** deepskysuite@gmail.com
+- **Apoyar el proyecto (opcional):** https://ko-fi.com/deepskysuite
 
 ## Requisitos
 
@@ -38,8 +37,6 @@ Download: [latest release](../../releases/latest).
   Alpaca deberían funcionar, pero aún no se han probado: cuéntanos qué tal.
 - **DeepSkyForce:** probado con imágenes de Seestar y DWARF. Con cámaras mono apila un solo
   filtro (luminancia, Hα…).
-
-Cada versión beta caduca a los 90 días: la app avisa unos días antes y se actualiza con un clic.
 
 ## Descarga
 
@@ -80,4 +77,4 @@ https://www.deepskysuite.com/privacidad
 
 ---
 
-Versión beta gratuita: puede contener errores y se ofrece sin garantías. Contacto: deepskysuite@gmail.com
+Software gratuito, ofrecido sin garantías. Contacto: deepskysuite@gmail.com
