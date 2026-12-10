@@ -1,6 +1,9 @@
 DeepSkyForce - What's new
 =========================
 
+10/12/2026
+- DeepSkyForce ends its beta phase and moves to production: it no longer expires and its use is completely free.
+
 09/12/2026
 - Planets from a video (SER, RAW AVI or MP4): the planet is recognised from the file name or the content (and can be changed in the Object selector), all the frames are stacked by default and the image comes out cropped to the planet. Alignment is multi-point, so it compensates the distortion that turbulence causes from one frame to the next, and it corrects atmospheric dispersion (the red edge on top and blue one below). Its finish adjusts sharpness, deconvolution, noise reduction, dispersion, saturation and brightness live.
 - The finish settings for the Moon, the Sun and the planets are now calculated from what each video measures (disc colour, limb darkening, noise, blur) instead of always being the same, and “Restore” goes back to those values. If a planet comes out burnt from too much exposure, it warns you.

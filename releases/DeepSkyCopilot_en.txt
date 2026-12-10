@@ -1,6 +1,9 @@
 DeepSkyCopilot - Changelog
 (changes by published release; most recent first)
 
+2026-12-10
+- DeepSkyCopilot ends its beta phase and moves to production: it no longer expires and its use is completely free.
+
 2026-12-09
 - New: planet videos, like the Moon ones: click the planet on the sky map (or right click » «Record a video of…») and it is added to the plan with a start time and a recording time; at that time the telescope points at the planet, adjusts the exposure (short, raising the gain if needed), centres and focuses on the planet itself and records a RAW AVI in the planet's folder (and, if you want, a colour one with its real colours) that DeepSkyForce stacks. It is only offered if your telescope sees the planet about 6 pixels wide or more (with a Seestar, Venus, Mars, Jupiter and Saturn; with a longer focal length also Mercury, Uranus and Neptune). The dialog tells you how many pixels the planet will cover and warns if the video is so long that the planet rotates too much to stack with detail.
 - New: the phone page can do more: pause and resume the plan (after the current shot), re-centre the target, park the telescope right now (if the plan is running, it stops it and parks), remove targets from the plan and change their start time, end time and exposure, search an object by name and add it to the plan in the free slot where it is visible, and find the telescope and connect it if it is disconnected. The page only shows the buttons your version of the app understands.

@@ -1,6 +1,9 @@
 DeepSkyForce - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+10/12/2026
+- **Ya es una versión de producción.** DeepSkyForce deja atrás la fase beta: ya no caduca y su uso es totalmente gratuito.
+
 09/12/2026
 - **Los planetas, con sus bandas y su detalle.** Suelta un vídeo de Júpiter, Saturno o Marte y obtienes una imagen nítida del planeta, con el detalle que la turbulencia de la atmósfera suele esconder.
 

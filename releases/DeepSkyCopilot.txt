@@ -1,6 +1,9 @@
 DeepSkyCopilot - Registro de cambios
 (novedades por versión publicada; lo más reciente arriba)
 
+2026-12-10
+- DeepSkyCopilot finaliza su fase beta y pasa a producción: ya no caduca y su uso es totalmente gratuito.
+
 2026-12-09
 - Nuevo: vídeos de planetas, como los de la Luna: pulsa el planeta en el mapa del cielo (o clic derecho » «Grabar un vídeo de…») y se añade al plan con hora de inicio y tiempo de grabación; a su hora el telescopio apunta al planeta, ajusta la exposición (corta, y sube la ganancia si hace falta), centra y enfoca con el propio planeta y graba un AVI RAW en la carpeta del planeta (y, si quieres, otro en color con sus colores) que DeepSkyForce apila. Solo se ofrece si tu telescopio lo ve de unos 6 píxeles o más (con un Seestar, Venus, Marte, Júpiter y Saturno; con una focal más larga también Mercurio, Urano y Neptuno). El diálogo dice cuántos píxeles ocupará el planeta y avisa si el vídeo es tan largo que el planeta gira demasiado para apilarlo con detalle.
 - Nuevo: la página del móvil permite más: pausar y reanudar el plan (tras la toma en curso), volver a centrar el objetivo, aparcar ya el telescopio (si el plan está en marcha, lo para y aparca), quitar objetivos del plan y cambiar su hora de inicio, su hora de fin y su exposición, buscar un objeto por su nombre y añadirlo al plan en el hueco libre donde se ve, y buscar el telescopio y conectarlo si está desconectado. La página enseña solo los botones que tu versión de la app entiende.

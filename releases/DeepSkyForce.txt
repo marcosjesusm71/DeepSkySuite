@@ -1,6 +1,9 @@
 DeepSkyForce - Novedades
 ========================
 
+10/12/2026
+- DeepSkyForce finaliza su fase beta y pasa a producción: ya no caduca y su uso es totalmente gratuito.
+
 09/12/2026
 - Planetas a partir de un vídeo (SER, AVI RAW o MP4): el planeta se reconoce por el nombre del archivo o por el contenido (y se puede cambiar en el selector Astro), se apilan por defecto todos los fotogramas y la imagen sale recortada al planeta. El alineado es multipunto, así que compensa la deformación que la turbulencia causa de un fotograma a otro, y corrige la dispersión atmosférica (el borde rojo arriba y azul abajo). Su acabado ajusta en vivo nitidez, deconvolución, reducción de ruido, dispersión, saturación y brillo.
 - Los ajustes del acabado de la Luna, el Sol y los planetas se calculan con lo que mide cada vídeo (color del disco, oscurecimiento del borde, ruido, emborronado) en lugar de ser siempre los mismos, y «Restaurar» vuelve a esos valores. Si un planeta sale quemado por exceso de exposición, lo avisa.

@@ -1,6 +1,9 @@
 DeepSkyForce - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+10/12/2026
+- **Now a production release.** DeepSkyForce leaves its beta phase behind: it no longer expires and it is completely free to use.
+
 09/12/2026
 - **The planets, with their bands and detail.** Drop in a video of Jupiter, Saturn or Mars and get a sharp image of the planet, with the detail that atmospheric turbulence usually hides.
 

@@ -1,6 +1,9 @@
 DeepSkyCopilot - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+2026-12-10
+- **The beta is over.** DeepSkyCopilot and DeepSkyForce move to production: no expiry, and completely free to use.
+
 2026-12-09
 - **Planet videos.** Pick a planet on the map (those your telescope sees big enough) and the app records a video ready to stack in DeepSkyForce, focusing and centring on the planet itself.
 - **Share your night, view only.** A separate link or QR lets anyone you choose watch, from wherever they are, what your telescope is doing at home —session, photos and plan— without being able to touch anything.
