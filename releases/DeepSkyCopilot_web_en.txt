@@ -1,6 +1,12 @@
 DeepSkyCopilot - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+2026-12-13
+- **Upcoming sky events.** Lunar eclipses, occultations, conjunctions and more, with the date and place of your plan; the ones that can be recorded go in with one click.
+- **Time-lapse of the Moon and the Sun.** One photo every so often, for example during an eclipse, and DeepSkyForce turns them into a video with no jumps.
+- **Record the Sun.** Schedule a video of the Sun at the time you like; before pointing at it, the telescope checks that it has the solar filter on and asks you if in doubt.
+- **Adjust the night with your mouse.** Drag the start or the end of each target in the night plan to begin later or finish earlier.
+
 2026-12-10
 - **The beta is over.** DeepSkyCopilot and DeepSkyForce move to production: no expiry, and completely free to use.
 

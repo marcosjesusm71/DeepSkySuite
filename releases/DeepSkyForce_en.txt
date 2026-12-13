@@ -1,6 +1,10 @@
 DeepSkyForce - What's new
 =========================
 
+13/12/2026
+- Time-lapse video of the Moon, the Sun or a planet from the loose photos saved by DeepSkyCopilot (just choose its folder: it recognizes they are Sun or Moon photos and opens the video): it comes out stabilized (the body always in the same place and north in the same direction, even if the field rotates or the body darkens as in an eclipse), with natural or constant brightness, choosing how long the video lasts (at 30 frames per second), and is saved as an AVI that any player opens.
+- Fixed: if you cancelled a quality analysis (or a stack) while a result was on screen, the Save FITS, TIFF and JPG buttons disappeared and did not come back; they now stay. Also fixed the buttons staying off after two finishing or star-reduction adjustments in a row.
+
 10/12/2026
 - DeepSkyForce ends its beta phase and moves to production: it no longer expires and its use is completely free.
 

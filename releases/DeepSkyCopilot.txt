@@ -1,6 +1,18 @@
 DeepSkyCopilot - Registro de cambios
 (novedades por versión publicada; lo más reciente arriba)
 
+2026-12-13
+- Nuevo: ventana «🔭 Eventos…» en el Plan con los próximos eclipses de Luna, fases, superlunas, ocultaciones, conjunciones, oposiciones y pasos de la ISS desde la fecha y el lugar con los que planificas; lo que se puede grabar se añade al plan con su hora de inicio.
+- Nuevo: time-lapse de la Luna, el Sol o un planeta: en el diálogo se elige «Time-lapse» y cada cuántos segundos hacer una foto; DeepSkyForce las convierte en un vídeo estabilizado.
+- Nuevo: ajuste «Cerrar el brazo del telescopio al terminar el Sol», marcado por defecto.
+- Nuevo: si hay dudas con el filtro solar con el plan en marcha, se puede contestar desde la página del móvil, que además avisa de que hay que hacerlo.
+- Nuevo: vídeo del Sol de día, solo con filtro solar: botón «☀️ Vídeo del Sol…» en el Plan (hora de inicio y minutos de grabación). Antes de apuntar al Sol el telescopio mira a otra zona del cielo y comprueba que no se ve nada; si no está claro que lleve el filtro, cierra el brazo y te pregunta. El botón «Ahora» del mapa ya lleva también a la hora actual de día, para elegir el Sol ahí.
+- Corregido: el progreso del plan, de la tele y del móvil cuenta las fotos de esa sesión en cada línea (con las de todas las teselas de un mosaico) y no lo acumulado de otras noches; en el móvil salían números enormes.
+- Corregido: al añadir un objeto, el giro del encuadre ya no sale de 180° (que dejaba la imagen apilada del revés) cuando 0° y 180° necesitan las mismas fotos: se elige el que deja el norte arriba.
+- Nuevo: si el acceso desde fuera de casa no conecta, el QR sale con un reborde rojo y el aviso (también en rojo) explica que puede ser un bloqueo de tu operador, como los de Cloudflare durante los partidos de fútbol en España, y no un fallo de la aplicación.
+- Nuevo: en el plan de la noche se puede cambiar cuándo empieza y cuándo acaba cada objetivo arrastrando el borde izquierdo («Desde») o el derecho («Hasta») de su franja; la hora se ve mientras arrastras, se ajusta a 5 minutos y Esc cancela.
+- Corregido: con los darks «Después de cada línea del plan», el plan de la noche los enseñaba todos al final; ahora aparece una tanda tras cada línea y las siguientes se retrasan lo que tardan, y la hora de fin prevista las cuenta.
+
 2026-12-10
 - DeepSkyCopilot finaliza su fase beta y pasa a producción: ya no caduca y su uso es totalmente gratuito.
 

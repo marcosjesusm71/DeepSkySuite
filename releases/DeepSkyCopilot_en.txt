@@ -1,6 +1,18 @@
 DeepSkyCopilot - Changelog
 (changes by published release; most recent first)
 
+2026-12-13
+- New: “🔭 Events…” window in the Plan with the upcoming lunar eclipses, phases, supermoons, occultations, conjunctions, oppositions and ISS transits from the date and place you are planning with; what can be recorded is added to the plan with its start time.
+- New: time-lapse of the Moon, the Sun or a planet: in the dialog you pick “Time-lapse” and how many seconds between photos; DeepSkyForce turns them into a stabilised video.
+- New: setting “Close the telescope arm when the Sun is finished”, on by default.
+- New: if the solar filter is in doubt while the plan runs, you can answer from the phone page, which also warns you that it has to be answered.
+- New: daytime video of the Sun, with a solar filter only: “☀️ Video of the Sun…” button in the Plan (start time and minutes to record). Before pointing at the Sun the telescope looks at another part of the sky and checks that nothing shows; if it is not clear that the filter is on, it closes the arm and asks you. The map's “Now” button now also goes to the current daytime hour, to pick the Sun there.
+- Fixed: the progress shown in the plan, on the TV and on the phone counts the photos of that session on each line (including those of every panel of a mosaic) instead of the total from other nights; the phone showed huge numbers.
+- Fixed: when adding an object, the framing rotation no longer comes out at 180° (which left the stacked image upside down) when 0° and 180° need the same photos: the one that leaves north up is chosen.
+- New: if access from outside the home cannot connect, the QR gets a red border and the notice (also in red) explains that it may be a block by your provider, like the Cloudflare ones during football matches in Spain, and not an app fault.
+- New: in the night plan you can change when each target starts and ends by dragging the left edge («From») or the right edge («Until») of its bar; the time shows while you drag, snaps to 5 minutes and Esc cancels.
+- Fixed: with darks set to «After each line of the plan», the night plan showed them all at the end; now a batch appears after each line, the following ones are delayed by what they take, and the expected end time counts them.
+
 2026-12-10
 - DeepSkyCopilot ends its beta phase and moves to production: it no longer expires and its use is completely free.
 

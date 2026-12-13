@@ -1,6 +1,10 @@
 DeepSkyForce - Novedades
 ========================
 
+13/12/2026
+- Vídeo time-lapse de la Luna, el Sol o un planeta a partir de las fotos sueltas que guarda DeepSkyCopilot (basta con elegir su carpeta: reconoce que son fotos del Sol o la Luna y abre el vídeo): sale estabilizado (el astro siempre en el mismo sitio y con el norte en la misma dirección, aunque el campo gire o el astro se oscurezca como en un eclipse), con el brillo natural o constante, eligiendo cuánto dura el vídeo (a 30 fotogramas por segundo), y se guarda como AVI que abre cualquier reproductor.
+- Corregido: si cancelabas un análisis de calidad (o un apilado) teniendo ya un resultado en pantalla, desaparecían los botones de guardar FITS, TIFF y JPG y no volvían; ahora siguen ahí. También se arregla que, tras dos ajustes seguidos de estrellas o del acabado, los botones se quedaran apagados.
+
 10/12/2026
 - DeepSkyForce finaliza su fase beta y pasa a producción: ya no caduca y su uso es totalmente gratuito.
 
