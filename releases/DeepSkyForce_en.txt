@@ -1,6 +1,12 @@
 DeepSkyForce - What's new
 =========================
 
+23/12/2026
+- New: sky time-lapse video (Milky Way) from the photos DeepSkyCopilot saves with the wide-angle camera in time-lapse mode: choosing their folder opens the video, vertical, with the black point, white balance and brightness shared by all the photos (if the exposure changed there are no jumps), and “Natural” (you see it brighten and darken) or “Constant” brightness.
+- New: Star Trails photo from the photos DeepSkyCopilot saves with the wide-angle camera not tracking the sky (“Star Trails” mode) or from the single photos of the Seestar app's Star Trails mode: choosing their folder joins them into one image where every star leaves its trail, without the lights of planes or satellites, with balanced colour and an optional fading tail; it appears in the usual viewer, where you adjust it and save it as FITS, TIFF or JPG like any stack. If there is landscape in the frame (buildings, trees, mountains) it is detected automatically and comes out sharp and with less noise; with the landscape photos DeepSkyCopilot takes before starting, also well exposed and with no burnt lights.
+- Fixed: if the quality filter rejected every frame, the session was left empty and they could be neither recovered nor stacked; now none is moved, and a session already set aside entirely opens the review so you can recover the ones you want.
+- Fixed: the app showed an error when closed while it was still computing the picture.
+
 13/12/2026
 - Time-lapse video of the Moon, the Sun or a planet from the loose photos saved by DeepSkyCopilot (just choose its folder: it recognizes they are Sun or Moon photos and opens the video): it comes out stabilized (the body always in the same place and north in the same direction, even if the field rotates or the body darkens as in an eclipse), with natural or constant brightness, choosing how long the video lasts (at 30 frames per second), and is saved as an AVI that any player opens.
 - Fixed: if you cancelled a quality analysis (or a stack) while a result was on screen, the Save FITS, TIFF and JPG buttons disappeared and did not come back; they now stay. Also fixed the buttons staying off after two finishing or star-reduction adjustments in a row.

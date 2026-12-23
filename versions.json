@@ -1,6 +1,24 @@
 {
   "versions": [
     {
+      "tag": "2026-12-23",
+      "MacOS": {
+        "zip": "DeepSkySuite-MacOS-2026-12-23.zip",
+        "size": 255214116,
+        "sha256": "036924e6b32ab0d6fca4b8ce7cdfb5f1947d614ffdec293507c9d54d3a04b5b7",
+        "apps": {
+          "DeepSkyForce": {
+            "built_at": "2026-12-23T09:36:21+00:00",
+            "version": "2026.12.23"
+          },
+          "DeepSkyCopilot": {
+            "built_at": "2026-12-23T09:37:45+00:00",
+            "version": "2026.12.23"
+          }
+        }
+      }
+    },
+    {
       "tag": "2026-12-13",
       "MacOS": {
         "zip": "DeepSkySuite-MacOS-2026-12-13.zip",
@@ -799,5 +817,5 @@
       }
     }
   ],
-  "signature": "9c35043c3d68984ccf10a0eaecc70531ae918d92655011f3930aa56c151b036be93d1f0392d3acc9f51d43e9f009fbb2ff65bca5844881647a6a198939fb8f05"
+  "signature": "b13ee6bdaad289c08c27a483a8c162f103e854fda77b6448a4d7b17c95e76de2a350637e0859e7de60f860e558f30f87c2901328fdcd8e4dc5276460fc087c03"
 }

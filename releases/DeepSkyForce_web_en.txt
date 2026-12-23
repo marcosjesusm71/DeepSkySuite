@@ -1,6 +1,9 @@
 DeepSkyForce - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+23/12/2026
+- **Star Trails photos.** The photos you take with your Seestar's wide angle without tracking the sky become a single image where every star draws its trail.
+
 10/12/2026
 - **Now a production release.** DeepSkyForce leaves its beta phase behind: it no longer expires and it is completely free to use.
 

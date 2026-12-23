@@ -1,6 +1,12 @@
 DeepSkyForce - Novedades
 ========================
 
+23/12/2026
+- Nuevo: vídeo time-lapse del cielo (Vía Láctea) a partir de las fotos que guarda DeepSkyCopilot con el gran angular en modo time-lapse: al elegir su carpeta abre el vídeo, vertical, con el negro, el balance de blancos y el brillo comunes a todas las fotos (si cambió la exposición no hay saltos), y con brillo «Natural» (se ve aclarar y oscurecer) o «Constante».
+- Nuevo: foto Star Trails a partir de las fotos que guarda DeepSkyCopilot con el gran angular sin seguir el cielo (modo «Star Trails») o de las fotos sueltas del modo Star Trails de la app de Seestar: al elegir su carpeta se unen en una sola imagen donde cada estrella deja su trazo, sin las luces de aviones ni satélites, con el color equilibrado y opción de cola que se desvanece; aparece en el visor de siempre, donde se ajusta y se guarda en FITS, TIFF o JPG como cualquier apilado. Si en el encuadre hay paisaje (edificios, árboles, montañas), se detecta solo y sale nítido y con menos ruido; con las fotos del paisaje que hace DeepSkyCopilot antes de empezar, además bien expuesto y sin luces quemadas.
+- Corregido: si el filtro de calidad descartaba todas las tomas, la sesión quedaba vacía y no se podían recuperar ni apilar; ahora no se mueve ninguna, y una sesión ya apartada entera abre la revisión para recuperar las que quieras.
+- Corregido: la aplicación daba un error al cerrarla mientras aún estaba calculando la imagen.
+
 13/12/2026
 - Vídeo time-lapse de la Luna, el Sol o un planeta a partir de las fotos sueltas que guarda DeepSkyCopilot (basta con elegir su carpeta: reconoce que son fotos del Sol o la Luna y abre el vídeo): sale estabilizado (el astro siempre en el mismo sitio y con el norte en la misma dirección, aunque el campo gire o el astro se oscurezca como en un eclipse), con el brillo natural o constante, eligiendo cuánto dura el vídeo (a 30 fotogramas por segundo), y se guarda como AVI que abre cualquier reproductor.
 - Corregido: si cancelabas un análisis de calidad (o un apilado) teniendo ya un resultado en pantalla, desaparecían los botones de guardar FITS, TIFF y JPG y no volvían; ahora siguen ahí. También se arregla que, tras dos ajustes seguidos de estrellas o del acabado, los botones se quedaran apagados.

@@ -1,6 +1,9 @@
 DeepSkyForce - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+23/12/2026
+- **Fotos Star Trails.** Las fotos que haces con el gran angular de tu Seestar sin seguir el cielo se convierten en una sola imagen donde cada estrella dibuja su trazo.
+
 10/12/2026
 - **Ya es una versión de producción.** DeepSkyForce deja atrás la fase beta: ya no caduca y su uso es totalmente gratuito.
 

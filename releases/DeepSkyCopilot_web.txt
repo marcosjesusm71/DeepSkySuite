@@ -1,6 +1,11 @@
 DeepSkyCopilot - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+2026-12-23
+- **Dos telescopios a la vez.** Conecta otro Seestar sin desconectar el primero: cada uno con su nombre, su plan y su carpeta, y lo eliges con un selector, también desde el móvil.
+- **La segunda cámara de tu Seestar.** En el S30 Plus, el S30 Pro y el S50 Pro puedes usar el gran angular para hacer Star Trails (estelas de estrellas) y time-lapses del cielo, con los edificios o los árboles quietos debajo.
+- **Tu cielo visible, medido en minutos.** Con el gran angular, el telescopio descubre qué tapan los edificios y los árboles con unas pocas fotos anchas, mucho más rápido que antes, y al revisar cada punto ves marcado su trozo de la foto.
+
 2026-12-13
 - **Los próximos eventos del cielo.** Eclipses de Luna, ocultaciones, conjunciones y más, con la fecha y el lugar de tu plan; los que se pueden grabar los añades con un clic.
 - **Time-lapse de la Luna y del Sol.** Una foto cada cierto tiempo, por ejemplo durante un eclipse, y DeepSkyForce las convierte en un vídeo sin saltos.

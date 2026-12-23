@@ -1,6 +1,11 @@
 DeepSkyCopilot - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+2026-12-23
+- **Two telescopes at once.** Connect another Seestar without disconnecting the first: each with its own name, plan and folder, and you pick one with a selector, from your phone too.
+- **Your Seestar's second camera.** On the S30 Plus, S30 Pro and S50 Pro you can use the wide angle to make star trails and sky time-lapses, with buildings or trees standing still underneath.
+- **Your visible sky, measured in minutes.** With the wide angle, the telescope finds out what buildings and trees block with just a few wide photos, much faster than before, and when you review each point you see its piece of the photo marked.
+
 2026-12-13
 - **Upcoming sky events.** Lunar eclipses, occultations, conjunctions and more, with the date and place of your plan; the ones that can be recorded go in with one click.
 - **Time-lapse of the Moon and the Sun.** One photo every so often, for example during an eclipse, and DeepSkyForce turns them into a video with no jumps.
