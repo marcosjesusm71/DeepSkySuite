@@ -3,16 +3,13 @@
 **🌐 Web oficial: [www.deepskysuite.com](https://www.deepskysuite.com)** · [English](https://www.deepskysuite.com/en/) ·
 [Galería](https://www.deepskysuite.com/galeria) · [Manuales (PDF)](https://www.deepskysuite.com/manuales/DeepSkyCopilot-manual.pdf)
 
-Software gratuito de astrofotografía de cielo profundo para **smart telescopes** (ZWO Seestar S30 y S50, DWARF) en
-macOS y Windows. Dos aplicaciones que funcionan juntas o por separado:
+Software gratuito de astrofotografía de cielo profundo para **smart telescopes** en macOS y Windows. Dos aplicaciones que funcionan juntas o por separado:
 
 - **DeepSkyCopilot**: copiloto de captura, alineación polar y control de telescopios ASCOM Alpaca. Captura toda la
   noche por ti.
 - **DeepSkyForce**: apilado y procesado de astrofotografía. Apila y procesa tus FITS en un clic.
 
-**English:** DeepSkySuite is free astrophotography software for smart telescopes (ZWO Seestar S30/S50, DWARF) on macOS
-and Windows. **DeepSkyCopilot** runs your night of capture (polar alignment, ASCOM Alpaca control) and
-**DeepSkyForce** stacks and processes your FITS files in one click. Website: https://www.deepskysuite.com/en/ ·
+**English:** DeepSkySuite is free astrophotography software for macOS and Windows. **DeepSkyCopilot** automates capture and polar alignment via ASCOM Alpaca and has been tested with ZWO Seestar S30, S30 Plus, S30 Pro, S50, and S50 Pro. DWARF control has not been tested with Copilot. **DeepSkyForce** stacks and processes FITS files and has been tested with images from all five Seestar models and DWARF. Website: https://www.deepskysuite.com/en/ ·
 Download: [latest release](../../releases/latest).
 
 > **El uso de las aplicaciones es gratuito.** Cualquiera puede descargarlas y usarlas, sin caducidad.
@@ -33,9 +30,9 @@ Download: [latest release](../../releases/latest).
 
 ## Hardware probado
 
-- **DeepSkyCopilot:** probado con Seestar S30 y S50. S30 Pro, S50 Pro y otros telescopios
-  Alpaca deberían funcionar, pero aún no se han probado: cuéntanos qué tal.
-- **DeepSkyForce:** probado con imágenes de Seestar y DWARF. Con cámaras mono apila un solo
+- **DeepSkyCopilot:** probado con ZWO Seestar S30, S30 Plus, S30 Pro, S50 y S50 Pro. El control de DWARF aún no se ha probado.
+  La app utiliza ASCOM Alpaca para el control de telescopios.
+- **DeepSkyForce:** probado con imágenes de esos cinco modelos Seestar y de DWARF. Con cámaras mono apila un solo
   filtro (luminancia, Hα…).
 
 ## Descarga
