@@ -1,6 +1,23 @@
 DeepSkyForce - Novedades
 ========================
 
+01/01/2027
+- Nuevo: tres estilos para el acabado, Natural, Vistoso y Hubble, a un clic; «Ajustar a mano» despliega todos los controles para acabar de ajustar la imagen.
+- Nuevo: Deshacer y Rehacer los retoques de la imagen (Ctrl/Cmd + Z), también los de las zonas.
+- Nuevo: los retoques se guardan en un archivo pequeño junto al FITS y vuelven solos al abrirlo otra vez; el FITS no se modifica.
+- Nuevo: la pantalla de inicio muestra las últimas imágenes y sesiones, y lo que ha apilado DeepSkyCopilot, para abrirlas con un clic.
+- Nuevo: al terminar un apilado, un resumen dice cuántas imágenes se usaron, por qué se quedaron fuera las demás y qué mejorar la próxima noche.
+- Nuevo: el JPG que deja el apilado automático de DeepSkyCopilot sale ya acabado, con el estilo Vistoso.
+- Nuevo: el apilado automático que lanza DeepSkyCopilot al acabar la noche usa los darks hechos esa noche, sin tener que elegirlos (si en los ajustes tienes elegida una carpeta de darks, manda la tuya).
+- Nuevo: spikes en las estrellas, con tamaño y ángulo a tu gusto: cuanto más grande la estrella, más largos («Ajustar a mano» > «Spikes en estrellas»).
+- Nuevo: suma en una sola imagen las tomas del mismo objeto hechas con telescopios distintos, aunque cambien la focal, el tamaño o el giro: «+ Añadir otra carpeta del mismo objeto», bajo la carpeta de la sesión, o arrastra varias a la vez. Cada telescopio se apila con sus darks y al final eliges el encuadre viendo las fotos; «Cambiar encuadre» lo cambia sin volver a apilar.
+- Mejorado: el acabado automático saca mejor las nebulosas débiles (Medusa, Corazón, Trompa de Elefante...), sin añadir grano.
+- Mejorado: apilar y calcular el acabado es más rápido, porque se aprovechan varios núcleos del procesador, y apilar dos veces la misma sesión da siempre el mismo resultado.
+- Mejorado: textos más grandes y con más contraste.
+- Mejorado: si no se usan los darks, se explica la causa (otra ganancia, otra exposición, otro tamaño).
+- Eliminado: el procesado con OpenAI y los perfiles de estirado: los estilos ocupan su lugar.
+- Corregido: se quita el botón «⋯» de la columna de ajustes; «Teselas» sale como una pestaña más cuando hay teselas que elegir.
+
 23/12/2026
 - Nuevo: vídeo time-lapse del cielo (Vía Láctea) a partir de las fotos que guarda DeepSkyCopilot con el gran angular en modo time-lapse: al elegir su carpeta abre el vídeo, vertical, con el negro, el balance de blancos y el brillo comunes a todas las fotos (si cambió la exposición no hay saltos), y con brillo «Natural» (se ve aclarar y oscurecer) o «Constante».
 - Nuevo: foto Star Trails a partir de las fotos que guarda DeepSkyCopilot con el gran angular sin seguir el cielo (modo «Star Trails») o de las fotos sueltas del modo Star Trails de la app de Seestar: al elegir su carpeta se unen en una sola imagen donde cada estrella deja su trazo, sin las luces de aviones ni satélites, con el color equilibrado y opción de cola que se desvanece; aparece en el visor de siempre, donde se ajusta y se guarda en FITS, TIFF o JPG como cualquier apilado. Si en el encuadre hay paisaje (edificios, árboles, montañas), se detecta solo y sale nítido y con menos ruido; con las fotos del paisaje que hace DeepSkyCopilot antes de empezar, además bien expuesto y sin luces quemadas.

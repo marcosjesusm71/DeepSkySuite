@@ -1,6 +1,12 @@
 DeepSkyCopilot - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+2027-01-01
+- **Your night at a glance.** When it is over, a window tells you what the telescope achieved with each object: good shots, time, and what was discarded and why.
+- **It warns you about wind.** If strong gusts are expected, it tells you which objects may come out blurred and you remove them from the plan with one click.
+- **It survives connection drops.** If the telescope vanishes from the network in the middle of the night, the app keeps looking for it until the plan ends and carries on from there.
+- **Telescopes in different places.** Each one works with its own location, sky and local time, and you can see at a glance which is taking photos and which is waiting.
+
 2026-12-23
 - **Two telescopes at once.** Connect another Seestar without disconnecting the first: each with its own name, plan and folder, and you pick one with a selector, from your phone too.
 - **Your Seestar's second camera.** On the S30 Plus, S30 Pro and S50 Pro you can use the wide angle to make star trails and sky time-lapses, with buildings or trees standing still underneath.

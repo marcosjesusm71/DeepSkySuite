@@ -1,6 +1,13 @@
 DeepSkyForce - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+01/01/2027
+- **Junta tus telescopios en una sola foto.** Si has fotografiado el mismo objeto con dos telescopios distintos, ahora puedes sumar todas esas horas en una imagen más limpia, aunque cada uno vea el cielo a su manera.
+- **Tu foto, a tu gusto en un clic.** Elige entre un acabado natural, vistoso o con los colores del Hubble, y si quieres, termina de ajustarlo a mano. Puedes deshacer cualquier cambio y tus retoques se guardan solos.
+- **Nebulosas débiles que por fin se ven.** El acabado automático saca mucho mejor los objetos más tenues sin ensuciar el cielo.
+- **Estrellas con destellos.** Si te gustan las cruces de luz de las fotos de los grandes telescopios, ahora puedes ponérselas a tus estrellas y elegir su tamaño.
+- **Consejos para la próxima noche.** Al terminar, te cuenta qué tomas no sirvieron, por qué, y qué puedes hacer para que la siguiente salga mejor.
+
 23/12/2026
 - **Fotos Star Trails.** Las fotos que haces con el gran angular de tu Seestar sin seguir el cielo se convierten en una sola imagen donde cada estrella dibuja su trazo.
 

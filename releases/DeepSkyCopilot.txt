@@ -1,6 +1,25 @@
 DeepSkyCopilot - Registro de cambios
 (novedades por versión publicada; lo más reciente arriba)
 
+2027-01-01
+- Nuevo: al terminar el plan (o si lo detienes) sale el resumen de la noche: de cada objetivo, las tomas buenas y su tiempo, las descartadas y por qué, y cómo quedó. No detiene el aparcado ni el apilado, y te espera abierto por la mañana.
+- Nuevo: aviso de viento: si se esperan rachas de más de 30 km/h, al crear el mejor plan o al ejecutarlo se avisa de las horas y los objetivos afectados, y puedes quitarlos o dejarlos; en el Plan esas líneas llevan 💨.
+- Nuevo: aviso si el plan de la noche no cabe en el disco de las capturas y cuando queda poco espacio (también en el móvil); si se llena, el plan termina en orden y el telescopio se aparca.
+- Nuevo: si se pierde la conexión con el telescopio durante el plan, se intenta recuperar hasta la hora en que acaba (antes, 10 minutos) y se sigue con el objetivo que toque a esa hora; a los 10 minutos avisa también en el móvil.
+- Nuevo: el apilado automático de la noche usa los darks de esa noche (necesita la versión de DeepSkyForce que sale con esta).
+- Nuevo: en Alt-Az, el encuadre de una sola foto se propone alineado con la cámara, así el objeto queda en el centro de todas las tomas y se aprovecha más tiempo de exposición. Las líneas ya guardadas conservan su giro.
+- Nuevo: «En directo» tiene los controles en una columna a la izquierda y el zoom sobre la foto, que gana tamaño.
+- Nuevo: «Objetivo» enseña más objetos en la tabla: la rotación queda plegada en «Ajustar el encuadre».
+- Nuevo: junto a «Ejecutar el plan» se dice qué falta para poder empezar, y el Plan explica los iconos de Luna, nubes, rocío y viento que aparecen en la lista. «Vídeo del Sol…» pasa a «Más opciones».
+- Nuevo: cada telescopio tiene su lugar de observación, con su cielo visible y su hora: puedes llevar a la vez telescopios que están en sitios distintos. Las horas son siempre las del lugar del telescopio y, si no coinciden con las de tu ordenador, al lado se ven las tuyas.
+- Nuevo: con varios telescopios, el selector de arriba (y el del móvil) enseña qué hace cada uno: reloj verde si está fotografiando, amarillo si su plan espera la hora de un objeto y sin reloj si no tiene plan en marcha; al lado, cuántos hay de cada.
+- Nuevo: atajos de teclado: Ctrl (⌘ en el Mac) + 0 a 4 cambia de pestaña y Ctrl/⌘ + F va al filtro de la tabla de la noche.
+- Corregido: la aplicación se quedaba parada 3 o 4 segundos al entrar en «Objetivo» y se atascaba al escribir en el filtro de la tabla.
+- Corregido: el giro del encuadre perdía los decimales y podía quedar hasta 1° desviado del de la cámara.
+- Corregido: en el Plan, un objetivo que no cabía en la noche salía como «completada» en Progreso.
+- Corregido: la app podía quedarse colgada al cerrarla si aún estaba contando las horas ya fotografiadas en un disco de red, y ese recuento empezaba casi de cero en la siguiente apertura.
+- Corregido: al cerrar la aplicación con un plan esperando la hora de un objeto no se avisaba y el plan se perdía; ahora pregunta y dice qué está haciendo cada telescopio.
+
 2026-12-23
 - Nuevo: varios telescopios a la vez, cada uno con su nombre, su plan y sus ajustes. Al conectar un telescopio por primera vez se te pide un nombre (después lo reconoce solo, sin depender de la IP ni del wifi); si buscas con uno ya conectado puedes conectar otro además (los dos capturan a la vez y el selector de arriba cambia de uno a otro) o cambiar de telescopio. La página del móvil también elige entre ellos y avisa de todos, y el nombre se cambia con el lápiz del estado del telescopio. La cabecera y el móvil enseñan su nombre. El plan que tenías antes se guarda solo en la carpeta de Planes (se abre desde «Planes ▾») y el primer telescopio que nombres empieza con el plan vacío.
 - Nuevo: Ajustes ▸ «Cada telescopio, en su propia carpeta» (marcado por defecto): las capturas nuevas van a «<capturas>/<nombre del telescopio>/…» y «Ya tienes» suma las de todos; lo ya guardado no se mueve. Sin marcar, comparten carpeta y cada foto lleva el nombre del telescopio.

@@ -1,6 +1,13 @@
 DeepSkyForce - Highlights for the website
 (what is worth highlighting in each published release, in plain language; most recent first)
 
+01/01/2027
+- **Bring your telescopes together in one photo.** If you have photographed the same object with two different telescopes, you can now add all those hours into one cleaner image, even if each one sees the sky its own way.
+- **Your photo, your way, in one click.** Choose a natural, vivid or Hubble-coloured finish and, if you like, fine-tune it by hand. You can undo any change and your edits are saved for you.
+- **Faint nebulae you can finally see.** The automatic finish brings out the dimmest objects far better without spoiling the sky.
+- **Stars that sparkle.** If you like the light crosses in big-telescope photos, you can now add them to your stars and choose their size.
+- **Tips for your next night.** When it finishes, it tells you which shots were no good, why, and what you can do to make the next ones better.
+
 23/12/2026
 - **Star Trails photos.** The photos you take with your Seestar's wide angle without tracking the sky become a single image where every star draws its trail.
 

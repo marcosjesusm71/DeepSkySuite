@@ -1,6 +1,12 @@
 DeepSkyCopilot - Novedades destacadas para la web
 (lo que merece destacarse de cada versión publicada, en lenguaje sencillo; lo más reciente arriba)
 
+2027-01-01
+- **Tu noche, resumida.** Al terminar, una ventana te cuenta qué ha conseguido el telescopio con cada objeto: tomas buenas, tiempo y qué se descartó y por qué.
+- **Avisa si va a hacer viento.** Si se esperan rachas fuertes, te dice qué objetos pueden salir movidos y los quitas del plan con un clic.
+- **Aguanta los cortes de conexión.** Si el telescopio desaparece de la red en plena noche, la app lo busca hasta que acaba el plan y sigue por donde toca.
+- **Telescopios en sitios distintos.** Cada uno trabaja con su lugar, su cielo y su hora, y de un vistazo ves cuál está fotografiando y cuál espera.
+
 2026-12-23
 - **Dos telescopios a la vez.** Conecta otro Seestar sin desconectar el primero: cada uno con su nombre, su plan y su carpeta, y lo eliges con un selector, también desde el móvil.
 - **La segunda cámara de tu Seestar.** En el S30 Plus, el S30 Pro y el S50 Pro puedes usar el gran angular para hacer Star Trails (estelas de estrellas) y time-lapses del cielo, con los edificios o los árboles quietos debajo.

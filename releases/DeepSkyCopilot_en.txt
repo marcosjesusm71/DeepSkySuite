@@ -1,6 +1,25 @@
 DeepSkyCopilot - Changelog
 (changes by published release; most recent first)
 
+2027-01-01
+- New: when the plan ends (or you stop it) a night summary appears: for each target, the good shots and their time, the discarded ones and why, and how it ended. It does not hold up parking or stacking, and it waits open for you in the morning.
+- New: wind warning: if gusts above 30 km/h are expected, creating the best plan or running it tells you the hours and the targets affected, and you can remove them or keep them; in the Plan those lines carry 💨.
+- New: warning if the night's plan does not fit on the captures disk and when space is running low (on the phone too); if it fills up, the plan ends in an orderly way and the telescope is parked.
+- New: if the connection to the telescope is lost during the plan, the app keeps trying until the time the plan ends (it used to be 10 minutes) and carries on with the target due at that moment; after 10 minutes it also warns on the phone.
+- New: the automatic stacking of the night uses that night's darks (it needs the DeepSkyForce version released together with this one).
+- New: in Alt-Az, single-photo framings are proposed aligned with the camera, so the object stays in the centre of every shot and more exposure time is put to use. Lines already saved keep their rotation.
+- New: “Live” has its controls in a column on the left and the zoom over the photo, which gets more room.
+- New: “Target” shows more objects in the table: the rotation is folded under “Adjust the framing”.
+- New: next to “Run the plan” you are told what is missing to be able to start, and the Plan explains the Moon, cloud, dew and wind icons shown in the list. “Sun video…” moves to “More options”.
+- New: each telescope has its own observing location, with its visible sky and its local time: you can run telescopes in different places at the same time. Times are always those of the telescope's location and, when they differ from your computer's, yours are shown next to them.
+- New: with several telescopes, the selector at the top (and the one on the phone) shows what each one is doing: a green clock if it is taking photos, a yellow one if its plan is waiting for a target's start time, and no clock if no plan is running; next to it, how many there are of each.
+- New: keyboard shortcuts: Ctrl (⌘ on the Mac) + 0 to 4 switches tabs and Ctrl/⌘ + F goes to the filter of the night table.
+- Fixed: the app froze for 3 or 4 seconds when entering “Target” and stuttered while typing in the table filter.
+- Fixed: the framing rotation lost its decimals and could end up to 1° off the camera's.
+- Fixed: in the Plan, a target that did not fit in the night showed as “completed” under Progress.
+- Fixed: the app could hang on closing while it was still counting the hours already captured on a network drive, and that count then started almost from scratch the next time.
+- Fixed: closing the app while a plan was waiting for a target's start time gave no warning and the plan was lost; now it asks and tells you what each telescope is doing.
+
 2026-12-23
 - New: several telescopes at once, each with its own name, plan and settings. The first time you connect a telescope you are asked for a name (afterwards it recognises it by itself, whatever its IP or wifi); if you search with one already connected you can connect another as well (both capture at the same time and the selector at the top switches between them) or switch telescopes. The phone page also chooses between them and alerts you about all of them, and the name is changed with the pencil in the telescope status. The header and the phone show its name. The plan you had before is saved by itself in the Plans folder (open it from “Plans ▾”) and the first telescope you name starts with an empty plan.
 - New: Settings ▸ “Each telescope in its own folder” (on by default): new captures go to “<captures>/<telescope name>/…” and “You already have” adds up all of them; what is already saved is not moved. Unchecked, they share the folder and each photo carries the telescope's name.
